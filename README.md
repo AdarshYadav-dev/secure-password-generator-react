@@ -1,4 +1,4 @@
-# 🔐 Secure Password Generator (React + Vite)
+# Secure Password Generator (React)
 
 A modern, fast and fully customizable **Password Generator** built using **React**, and **Tailwind CSS**.  
 This tool helps users generate strong, secure, and random passwords instantly with adjustable settings like:
@@ -16,19 +16,19 @@ No passwords are stored — everything runs on the client-side for maximum priva
 
 ---
 
-## 📂 Project Features
+##  Project Features
 
-- ⚡ **React** for blazing-fast performance  
-- 🎨 **TailwindCSS UI** for a clean and modern interface  
-- 🔒 **Secure password generator** with randomness  
-- 📊 **Strength meter** (Weak, Medium, Strong, Very Strong)  
-- 📋 **Copy to clipboard** with toast notification  
-- 🔄 **Refresh button** to regenerate instantly  
-- 📱 Fully responsive design  
+-  **React** for blazing-fast performance  
+-  **TailwindCSS UI** for a clean and modern interface  
+-  **Secure password generator** with randomness  
+-  **Strength meter** (Weak, Medium, Strong, Very Strong)  
+-  **Copy to clipboard** with toast notification  
+-  **Refresh button** to regenerate instantly  
+-  Fully responsive design  
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology       | Purpose     |
 | ---------------- | ----------- |
@@ -38,7 +38,7 @@ No passwords are stored — everything runs on the client-side for maximum priva
 
 ---
 
-## 📦 Installation & Setup
+##  Installation & Setup
 
 Follow the steps below to run this project locally:
 
